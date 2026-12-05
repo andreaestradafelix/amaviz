@@ -6,6 +6,9 @@ import '../styles/navbar.css';
 
 export default function Navbar() {
 
+    const [open, setOpen] = useState(false);
+    const close = () => setOpen(false);
+
     return (
 
         <div className="nav-container">
@@ -17,7 +20,19 @@ export default function Navbar() {
                     <Link to="/faqs">FAQs</Link>
                 </div>
 
+                <button className="nav-hamburger" onClick={() => setOpen(o => !o)}>
+                    {open ? '✕' : '☰'}
+                </button>
+
             </nav>
+
+
+             <div className={`mobile-menu${open ? ' open' : ''}`}>
+                <Link to="/menu" onClick={close}>Servicios</Link>
+                <Link to="/about" onClick={close}>Acerca de</Link>
+                <Link to="/faqs" onClick={close}>FAQs</Link>
+                <Link to="/galeria" onClick={close}>Journal</Link>
+            </div>
         </div>
 
     );
