@@ -14,6 +14,9 @@ export default function Home() {
 
 
             {/*Imagen */}
+            <div className="amaviz-imagen">
+
+            </div>
 
             {/*Evaluación*/}
             <div className="amaviz-evaluar">
@@ -23,9 +26,46 @@ export default function Home() {
                     <h3 className="evaluar-subtitulo">evaluamos tu piel</h3>
                 </div>
 
+                <div className="pasos-section">
+                    {pasos.map((item) => (
+                        <Paso
+                            key={item.id}
+                            num={item.num}
+                            paso={item.paso}
+                            descripcion={item.descripcion}
+                        />
+                    ))}
+                </div>
+            </div>
 
+            {/*Carrusel de fotos*/}
+            <div className="amaviz-carrusel">
 
+            </div>
 
+            {/*Ubicación y horario*/}
+            <div className="amaviz-info">
+                <div className="ubi-horario-section">
+                    <p className="ubi-horario">UBICACIÓN & HORARIO</p>
+                    <p className="ubi-horario-title">Amaviz Cosmetología</p>
+                    <p className="info">Calle Talamante 401 Navojoa, Sonora. <br />
+                        Lunes - Viernes: 10am - 7pm<br />
+                        Sábado: 10am - 5pm<br />
+                        Domingos: Cerrado</p>
+                </div>
+                <div className="amaviz-img-lugar">
+                    {/*Imagen de Amaviz*/}
+                    <img></img>
+                </div>
+
+            </div>
+
+            {/*Marcas*/}
+            <div className="amaviz-marcas">
+                <p className="brands-texts">Concoce las marcas con las que trabajamos</p>
+                <img className="marcas-img" src="src/assets/imagenes/ainhoa.png" alt="ainhoa"/>
+                <img className="marcas-img" src="src/assets/imagenes/celluma.png" alt="celluma"/>
+                <img className="marcas-img" src="src/assets/imagenes/germaine.png" alt="germanie"/>
             </div>
 
 
