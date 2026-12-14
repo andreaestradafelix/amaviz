@@ -43,3 +43,8 @@
     text-align: justify;
     font-size: 1.1rem;
 }
+.faq-icon {
+    font-size: 1.3rem;
+    line-height: .5;
+    flex-shrink: 0;
+}
