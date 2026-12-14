@@ -1,5 +1,6 @@
 import Paso from "../components/Paso"
 import { pasos } from "../data/pasos"
+import '../styles/home.css'
 
 export default function Home() {
     return (
@@ -22,8 +23,8 @@ export default function Home() {
             <div className="amaviz-evaluar">
 
                 <div className="evaluar-section">
-                    <h2 className="evaluar-titulo">it's time to enter your glow era!</h2>
-                    <h3 className="evaluar-subtitulo">evaluamos tu piel</h3>
+                    <p className="evaluar-titulo">it's time to enter your glow era!</p>
+                    <p className="evaluar-subtitulo">evaluamos tu piel</p>
                 </div>
 
                 <div className="pasos-section">

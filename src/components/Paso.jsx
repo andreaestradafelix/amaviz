@@ -1,15 +1,19 @@
 
-import { pasos } from "../data/pasos";
+export default function Paso({ num, paso, descripcion }) {
 
-export default function Paso({num, paso, descripcion}) {
+    return (
 
-    return(
-        <div className="paso-card">
-            <span className="paso-num">{num}</span>
-            <h3 className="paso-nombre">{paso}</h3>
+
+        <div className="paso">
+            <div className="paso-header">
+                <span className="paso-num">{num}.</span>
+                <h3 className="paso-nombre">{paso}</h3>
+            </div>
             <p className="paso-descripcion">{descripcion}</p>
         </div>
+
+
     )
-  
+
 
 }

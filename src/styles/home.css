@@ -1,0 +1,168 @@
+
+/*Texto de bienvenida*/
+.amaviz-home-text {
+    /*background-color: beige; cambiar a blanco*/
+    text-align: left;
+    padding: 60px;
+    content: normal;
+    color: #124377;
+}
+.welcome-text {
+    /*background-color: aqua; Borrar*/
+    padding: 1.5px;
+    font-size: 2.5rem;
+    font-weight: 500; /*grosor de letra*/;
+}
+.paragraph-text{
+    background-color:aliceblue;
+    padding: 1.5px;
+    font-size: 1.25rem;
+    max-width: 700px;
+    /*margin: 0 auto;*/
+}
+.descarga-tarjeta{
+    /*background-color: aqua;*/
+    padding: 1.5px;
+    font-size: 1.25rem;
+}
+
+/*Evaluación*/
+.amaviz-evaluar{
+    /*background-color: blueviolet;*/
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+.evaluar-section{
+    text-align: center;
+    margin-bottom: 3rem;
+}
+.evaluar-titulo{
+    font-size: 2rem; /*Checar tamaño*/
+    font-weight: 400; /*Checar grosor*/
+    color: #a6a6a6; /*Cambiar color*/
+    margin-bottom: 0.03rem;
+}
+.evaluar-subtitulo{
+    font-size: 1.80rem;
+    font-weight: 400;
+    color:#a6a6a6;
+    margin: 0;
+}
+.pasos-section{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 4rem;
+}
+.paso{
+    display: flex;
+    flex-direction: column;
+}
+.paso-header{
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+.paso-num{
+    font-size: 1.5rem;
+    font-weight: 400;
+    color:#124377;
+}
+.paso-nombre{
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #124377;
+}
+.paso-descripcion{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #124377;
+    text-align: left;
+    padding-left: 2rem;
+}
+
+
+
+
+/*Carrusel*/
+
+
+/*Horario y Ubicación*/
+.amaviz-info{
+   /* background-color: blueviolet; /*Borrar*/
+    max-width: 950px;
+    width: 100%;
+    margin: 4rem auto;
+    padding: 0 2rem;
+
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: 5rem;
+}
+
+.ubi-horario-section{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.ubi-horario{
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #124377;
+    margin-bottom: 0.4rem;
+}
+.ubi-horario-title{
+    font-size: 1.4rem;
+    font-weight: 400;
+    color:#124377;
+    margin-bottom: 0.8rem;
+}
+.info{
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #124377;
+}
+
+/*Imagen*//* Imagen del lugar */
+/*.amaviz-img-lugar {
+    width: 100%;
+    height: 235px;
+    overflow: hidden;
+    border-radius: 0.4rem;
+}
+
+.amaviz-img-lugar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+} */
+
+.amaviz-marcas{
+    grid-column: 1/ -1;
+    background-color: yellowgreen; /*quitar color*/
+    text-align: center;
+    color: #124377;
+    
+}
+.brands-text{
+    margin: 10px;
+    font-size: 1.1rem;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+.marcas-img{
+    margin-bottom: 10px;
+    max-width: 120px;
+    height: auto;
+}
