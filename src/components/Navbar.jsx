@@ -15,7 +15,7 @@ export default function Navbar() {
             <nav className="nav">
                 <Link to="/"><img className="nav-logo" src="/public/logoamaviz.png" alt="logo"></img></Link>
                 <div className="nav-link">
-                    <Link to="/menu">Servicios</Link>
+                    <Link to="/services">Servicios</Link>
                     <Link to="/about">Acerca de</Link>
                     <Link to="/faqs">FAQs</Link>
                 </div>

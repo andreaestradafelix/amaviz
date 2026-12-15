@@ -3,6 +3,7 @@ import './App.css'
 
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
+import Services from './pages/Services';
 import Faqs from './pages/Faqs';
 
 //import Home from './pages/Home';
@@ -15,6 +16,7 @@ function App() {
       <main>
         <Routes>
           <Route path='/' element={<Home />} />
+          <Route path='/services'element={<Services />} />
           <Route path="/faqs" element={<Faqs />} />
 
         </Routes>
