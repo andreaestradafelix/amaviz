@@ -1,0 +1,114 @@
+.amaviz-services {
+    width: 100%;
+    padding: 50px 0 0;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.services-title {
+    margin: 0 40px;
+    font-size: 26px;
+    font-weight: 400;
+    color: #254e75;
+    text-transform: lowercase;
+    line-height: 1.2;
+}
+
+.services-description {
+    margin: 2px 40px 50px;
+    font-size: 12px;
+    font-weight: 300;
+    color: #254e75;
+}
+
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    height: 375px;
+    gap: 0;
+}
+
+.service-item {
+    position: relative;
+    display: block;
+    height: 100%;
+    overflow: hidden;
+
+    text-decoration: none;
+    color: inherit;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        z-index 0.3s ease;
+}
+
+.service-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.services-btn {
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+
+    font-size: 30px;
+    font-weight: 400;
+    color: #254e75;
+
+    text-transform: lowercase;
+    text-decoration: none;;
+}
+
+.services-btn:hover {
+    opacity: 0.65;
+}
+
+.service-item:hover {
+    transform: scale(1.035) translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+
+.service-item:hover .service-img {
+    transform: scale(1.06);
+}
+
+
+/* EFECTO AL SELECCIONAR CON TECLADO */
+
+.service-item:focus-visible {
+    outline: 2px solid #254e75;
+    outline-offset: 3px;
+    z-index: 2;
+}
+
+@media (max-width: 768px) {
+    .services-list {
+        height: 300px;
+    }
+
+    .services-btn {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-list {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .service-item {
+        height: 300px;
+    }
+}

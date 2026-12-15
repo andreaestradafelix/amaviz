@@ -11,7 +11,8 @@ export default function Services() {
 
             <h1 className="services-title">servicios</h1>
             <p className="services-description"> Explora nuestros servicios, diseñados especialmente para ti</p>
-            <div className="services-list">
+
+            {/*<div className="services-list">
                 {services.map((service) => (
                     <div className="service-item" key={service.id}>
                         <img className="service-img" src={service.img} alt={service.type} />
@@ -24,7 +25,30 @@ export default function Services() {
                     </div>
                 ))}
 
+            </div>*/}
+
+
+            <div className="services-list">
+                {services.map((service) => (
+                    <Link
+                        to={service.ulr}
+                        className="service-item"
+                        key={service.id}
+                    >
+                        <img
+                            className="service-img"
+                            src={service.img}
+                            alt={service.type}
+                        />
+
+                        <span className="services-btn">
+                            {service.type}
+                        </span>
+                    </Link>
+                ))}
             </div>
+
+
         </section>
     )
 
