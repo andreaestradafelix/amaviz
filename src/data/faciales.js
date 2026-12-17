@@ -1,5 +1,5 @@
 
-const menufaciales = [
+export const menufaciales = [
     {
         id: 1,
         nombre: "Limpieza Profunda",

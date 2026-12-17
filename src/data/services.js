@@ -4,7 +4,7 @@ export const services = [
         id: 1,
         type: "faciales",
         img: "src/assets/imagenes/laser.jpg",
-        ulr: ""
+        ulr: "src/data/Faciales.jsx"
     },
         {
         id: 2,

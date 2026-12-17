@@ -9,8 +9,10 @@ export default function Services() {
     return (
         <section className="amaviz-services" id="services">
 
-            <h1 className="services-title">servicios</h1>
-            <p className="services-description"> Explora nuestros servicios, diseñados especialmente para ti</p>
+            <header className="services-header">
+                <h1 className="services-title">servicios</h1>
+                <p className="services-description"> Explora nuestros servicios, diseñados especialmente para ti</p>
+            </header>
 
             {/*<div className="services-list">
                 {services.map((service) => (
