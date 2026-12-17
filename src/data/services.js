@@ -10,7 +10,7 @@ export const services = [
         id: 2,
         type: "láser",
         img: "src/assets/imagenes/laser.jpg",
-        url: "/laser"
+        url: "/laserIndividual"
     },
         {
         id: 3,
