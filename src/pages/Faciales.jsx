@@ -13,7 +13,7 @@ export default function Faciales() {
     return (
         <section className="amaviz-faciales" id="faciales">
 
-            <header>
+            <header className='header-faciales'>
                 <h1 className='faciales-title'>faciales</h1>
                 <p className='faciales-description'>Cada facial es personalizado
                     según tu tipo de piel y sus necesidades, <br />
