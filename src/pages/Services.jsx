@@ -33,7 +33,7 @@ export default function Services() {
             <div className="services-list">
                 {services.map((service) => (
                     <Link
-                        to={service.ulr}
+                        to={service.url}
                         className="service-item"
                         key={service.id}
                     >

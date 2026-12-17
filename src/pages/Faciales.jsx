@@ -23,7 +23,7 @@ export default function Faciales() {
             <div className="faciales-list">
                 {menufaciales.map((facial) => {
                     const isOpen = activeId === facial.id;
-                    const mensaje = `¡Hola! me interesa agendar una cita para el tratamiento ${facial.nombre}. ¿Me podrían dar información sobre disponibilidad`;
+                    const mensaje = `¡Hola! me interesa agendar una cita para el tratamiento ${facial.nombre}. Me podrían dar información sobre disponibilidad.`;
                     const whatsappUrl = `https://wa.me/${cel}?text=${encodeURIComponent(mensaje)}`;
 
                     return (
@@ -48,7 +48,7 @@ export default function Faciales() {
                                     <a href={whatsappUrl}
                                         target='_blank'
                                         rel="noopener noreferrer"
-                                        className="facial-booking"></a>
+                                        className="facial-booking">Agendar</a>
                                 </div>
                             )}
 
