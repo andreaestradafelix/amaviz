@@ -1,0 +1,175 @@
+/*Sección de corporal*/
+.amaviz-corporal {
+    width: 100%;
+    padding: 25px 32px 60px;
+    box-sizing: border-box;
+    color: #254e75;
+    background-color: #fff;
+    font-family: 'Open Sauce One', sans-serif;
+}
+
+/*Encabezado*/
+.header-corporal {
+
+    margin-bottom: 28px;
+}
+
+.corporal-title {
+    font-size: 38px;
+    font-weight: 400;
+    text-transform: lowercase;
+    margin: 0 0 5px;
+    line-height: 1.2;
+}
+
+.corporal-description {
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/*Lista de corporal*/
+.corporal-list {
+    width: 100%;
+}
+
+/*corporal*/
+.corporal-item {
+    width: 100%;
+    border-bottom: 1px solid #c9bba9;
+}
+
+/*Sección del corporal*/
+.corporal-toggle {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 5px;
+
+    background: transparent;
+    border: none;
+
+    color: #254e75;
+    font-family: inherit;
+    font-size: 15px;
+    text-align: left;
+
+    cursor: pointer;
+}
+
+/*Nombre de corporal*/
+.corporal-name {
+    font-weight: 400;
+}
+
+/* "-" y "+" */
+.corporal-icon {
+    margin-left: auto;
+
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 1;
+
+    transition: transform 0.3s ease;
+}
+
+/*contenido desplegado*/
+.corporal-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+
+    padding: 0 5px 20px;
+
+    animation: facialReveal 0.3s ease;
+}
+
+/*Descripción */
+
+.corporal-text {
+    flex: 1;
+    max-width: 650px;
+
+    margin: 0;
+
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+/*Botón de agendar*/
+.corporal-booking {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 110px;
+    padding: 12px 22px;
+
+    border: 1px solid #254e75;
+    border-radius: 30px;
+
+    color: #254e75;
+    background: transparent;
+
+    font-size: 12px;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+/*Hover de agendar*/
+.corporal-booking:hover {
+    background-color: #254e75;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/*Animacion*/
+
+@keyframes facialReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px) {
+
+    .corporal-section {
+        padding: 25px 20px 40px;
+    }
+
+    .corporal-title {
+        font-size: 32px;
+    }
+
+    .corporal-description {
+        font-size: 12px;
+    }
+
+    .corporal-content {
+        gap: 20px;
+    }
+
+    .corporal-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .corporal-text {
+        font-size: 13px;
+    }
+
+    .corporal-booking {
+        align-self: flex-end;
+    }
+}
