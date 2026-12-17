@@ -4,9 +4,9 @@ import './App.css'
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import Services from './pages/Services';
-import Faqs from './pages/Faqs';
 import Faciales from './pages/Faciales';
-
+import Corporal from './pages/Corporal';
+import Faqs from './pages/Faqs';
 //import Home from './pages/Home';
 
 function App() {
@@ -19,6 +19,7 @@ function App() {
           <Route path='/' element={<Home />} />
           <Route path='/services'element={<Services />} />
           <Route path='/faciales' element={<Faciales />} />
+          <Route path='/corporal'element={<Corporal />} />
           <Route path="/faqs" element={<Faqs />} />
 
         </Routes>
