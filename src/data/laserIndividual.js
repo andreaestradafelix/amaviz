@@ -1,5 +1,5 @@
 
-export const zonasIndividual = [
+export const menulaser = [
     {
         id: 1,
         nombre: "Mini",
