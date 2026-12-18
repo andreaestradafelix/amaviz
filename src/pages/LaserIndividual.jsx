@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { menulaser } from "../data/laserIndividual";
-import "../styles/laserindividual.css";
+import "../styles/laserIndividual.css";
 
 export default function DepilacionLaser() {
 
